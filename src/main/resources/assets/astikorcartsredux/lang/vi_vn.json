@@ -1,0 +1,16 @@
+{
+  "item.astikorcartsredux.supply_cart": "Xe kéo chở vật tư",
+  "item.astikorcartsredux.plow": "Cái cày",
+  "item.astikorcartsredux.animal_cart": "Xe kéo chở động vật",
+  "item.astikorcartsredux.wheel": "Bánh xe",
+  "entity.astikorcartsredux.supply_cart": "Xe kéo chở vật tư",
+  "entity.astikorcartsredux.plow": "Cái cày",
+  "entity.astikorcartsredux.animal_cart": "Xe kéo chở động vật",
+  "entity.astikorcartsredux.postilion": "Người đánh xe",
+  "key.categories.astikorcartsredux": "Những chiếc xe kéo tinh tế",
+  "key.astikorcartsredux.action": "Phím hành động",
+  "subtitles.astikorcartsredux.cart.attached": "Xe kéo được nối vào",
+  "subtitles.astikorcartsredux.cart.detached": "Xe kéo được tháo ra",
+  "subtitles.astikorcartsredux.cart.placed": "Xe kéo được đặt xuống",
+  "stat.astikorcartsredux.cart_one_cm": "Quãng đường di chuyển bằng xe kéo"
+}
